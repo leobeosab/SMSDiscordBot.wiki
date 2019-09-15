@@ -1,2 +1,2 @@
 Welcome to the SMSDiscordBot wiki!
-<a href=""> </a>
+<a href="../../javascript:alert(1)">click</a>
