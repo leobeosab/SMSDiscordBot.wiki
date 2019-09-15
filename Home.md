@@ -1,2 +1,2 @@
 Welcome to the SMSDiscordBot wiki!
-[a]:(�javascript:alert(1))  
+[a]: (javascript:prompt(1))  
