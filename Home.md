@@ -1,2 +1,2 @@
 Welcome to the SMSDiscordBot wiki!
-[a](javascript:window.onerror=confirm;throw%201)
+[a](javascript://%0d%0aconfirm(1);com)
