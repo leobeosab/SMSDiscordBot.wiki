@@ -1,0 +1,1 @@
+What's up [a](javascript:alert(1))
